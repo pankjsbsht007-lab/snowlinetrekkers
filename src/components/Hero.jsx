@@ -4,7 +4,7 @@ import { Users, Star, ArrowRight } from "lucide-react";
 import hero from "../assets/hero2.webp";
 
 const stats = [
-  { icon: Users,  label: "Curated Himalayan Treks" },
+  { icon: Users, value: "12", label: "Curated Himalayan Treks" },
   { icon: Star, value: "3800m+", label: "Altitude, Every Route" },
 ];
 
