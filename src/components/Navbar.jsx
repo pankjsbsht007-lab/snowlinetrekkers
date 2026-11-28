@@ -55,7 +55,7 @@ export default function Navbar() {
           />
           <span
             className={`font-display text-xl sm:text-xl tracking-wide leading-none transition-colors ${
-              isSolid ? "text-navy-900" : "text-white"
+              isSolid ? "text-navy-800" : "text-white"
             }`}
           >
             Snowline Trekkers
