@@ -25,15 +25,11 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-navy-950/40 via-transparent to-transparent" />
 
       <div className="relative z-10 w-full mx-auto max-w-7xl px-5 sm:px-8 pt-28 pb-12 sm:pb-24 mt-auto">
-        <h1
+        <h2
           className={`font-display text-white leading-[1.1] text-3xl sm:text-5xl md:text-7xl max-w-3xl transition-all duration-700 delay-100 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
-        >
-          Snowline Trekkers
-         
-          
-        </h1>
+        >Snowline Trekkers</h2>
         <p
           className={`text-blue-50/90 text-base sm:text-lg mt-5 sm:mt-6 max-w-xl leading-relaxed transition-all duration-700 delay-200 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
