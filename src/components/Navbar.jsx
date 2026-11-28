@@ -40,7 +40,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
         isSolid
           ? "bg-white/95 backdrop-blur shadow-[0_4px_24px_-8px_rgba(10,26,61,0.15)]"
           : "bg-transparent"
