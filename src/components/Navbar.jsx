@@ -47,7 +47,7 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto max-w-3xl px-5 sm:px-8 flex items-center justify-between h-20">
-        <NavLink to="/" className="flex items-center gap-2 shrink-0">
+        <NavLink to="/" className="flex items-left gap-2 shrink-0">
           <img 
             src={logoImg} 
             alt="Snowline Trekkers Logo" 
