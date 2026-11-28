@@ -46,7 +46,7 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <nav className="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between h-20">
+      <nav className="mx-auto max-w-5xl px-5 sm:px-8 flex items-center justify-between h-20">
         <NavLink to="/" className="flex items-center gap-2 shrink-0">
           <img 
             src={logoImg} 
@@ -54,7 +54,7 @@ export default function Navbar() {
             className="h-10 w-auto object-contain" 
           />
           <span
-            className={`font-display text-xl sm:text-2xl tracking-wide leading-none transition-colors ${
+            className={`font-display text-xl sm:text-xl tracking-wide leading-none transition-colors ${
               isSolid ? "text-navy-900" : "text-white"
             }`}
           >
