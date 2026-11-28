@@ -11,7 +11,7 @@ export default function ServiceHeroBanner({
       </div>
       <div className="bg-white p-8 sm:p-12 flex flex-col justify-center">
         <span className="text-blue-600 text-xs font-semibold tracking-[0.2em] uppercase mb-3">{eyebrow}</span>
-        <h2 className="font-display text-3xl sm:text-4xl text-black">{title}</h2>
+        <h3 className="font-display text-3xl sm:text-4xl text-black">{title}</h3>
         <p className="text-black/75 leading-relaxed mt-4 max-w-md">{description}</p>
 
         {featured && (
