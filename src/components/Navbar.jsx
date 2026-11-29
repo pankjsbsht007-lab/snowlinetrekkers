@@ -47,7 +47,7 @@ export default function Navbar() {
     >
       <nav className="mx-auto max-w-5xl px-5 sm:px-8 h-20 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr]">
   {/* Left: logo and name */}
-  <NavLink to="/" className="flex items-center gap-2 shrink-0">
+  <NavLink to="/" className="flex items-left gap-2 shrink-0">
     <img
       src={logoImg}
       alt="Snowline Trekkers Logo"
@@ -91,7 +91,7 @@ export default function Navbar() {
   </ul>
 
   {/* Right: social links and CTA */}
-  <div className="hidden md:flex items-center justify-self-end gap-4">
+  <div className="hidden md:flex items-right justify-self-end gap-4">
     <div className="flex items-center gap-2">
       {socialLinks.map(({ label, href, icon: Icon }) => (
         <a
