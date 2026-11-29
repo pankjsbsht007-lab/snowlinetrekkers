@@ -53,7 +53,7 @@ export default function Navbar() {
             className="h-10 w-auto object-contain" 
           />
           <span
-            className={`font-display text-xl sm:text-2xl tracking-wide leading-none transition-colors ${
+            className={`font-display text-xl sm:text-xl tracking-wide leading-none transition-colors ${
               isSolid ? "text-navy-900" : "text-white"
             }`}
           >
