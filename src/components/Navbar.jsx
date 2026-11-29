@@ -45,15 +45,15 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <nav className="mx-auto max-w-5xl px-5 sm:px-8 flex items-center justify-between h-20">
+      <nav className="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between h-20">
         <NavLink to="/" className="flex items-center gap-2 shrink-0">
           <img 
             src={logoImg} 
             alt="Snowline Trekkers Logo" 
-            className="h-8 w-auto object-contain" 
+            className="h-10 w-auto object-contain" 
           />
           <span
-            className={`font-display text-xl sm:text-xl tracking-wide leading-none transition-colors ${
+            className={`font-display text-xl sm:text-2xl tracking-wide leading-none transition-colors ${
               isSolid ? "text-navy-900" : "text-white"
             }`}
           >
@@ -71,7 +71,7 @@ export default function Navbar() {
               >
                 {({ isActive }) => (
                   <span
-                    className={`relative text-[12px] font-semibold tracking-[0.08em] uppercase pb-1 transition-colors ${
+                    className={`relative text-[13px] font-semibold tracking-[0.08em] uppercase pb-1 transition-colors ${
                       isSolid ? "text-navy-800" : "text-white"
                     } ${isActive ? "" : "opacity-90 group-hover:opacity-100"}`}
                   >
@@ -88,7 +88,7 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="hidden md:flex items-center gap-6">
+        <div className="hidden md:flex items-center gap-4">
           <div className="flex items-center gap-2">
             {socialLinks.map(({ label, href, icon: Icon }) => (
               <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label}
