@@ -45,7 +45,7 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <nav className="mx-auto max-w-5xl px-5 sm:px-8 h-20 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr]">
+      <nav className="mx-auto max-w-6xl px-5 sm:px-8 h-20 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr]">
   {/* Left: logo and name */}
   <NavLink to="/" className="flex items-left gap-2 shrink-0">
     <img
@@ -63,7 +63,7 @@ export default function Navbar() {
   </NavLink>
 
   {/* Center: navigation links */}
-  <ul className="hidden md:flex items-center justify-center gap-9">
+  <ul className="hidden md:flex items-center justify-center gap-8">
     {links.map((link) => (
       <li key={link.to}>
         <NavLink
@@ -91,7 +91,7 @@ export default function Navbar() {
   </ul>
 
   {/* Right: social links and CTA */}
-  <div className="hidden md:flex items-right justify-self-end gap-4">
+  <div className="hidden md:flex items-right justify-self-end gap-3">
     <div className="flex items-center gap-2">
       {socialLinks.map(({ label, href, icon: Icon }) => (
         <a
