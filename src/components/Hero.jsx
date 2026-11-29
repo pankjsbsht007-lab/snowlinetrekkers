@@ -18,7 +18,7 @@ export default function Hero() {
         src={hero}
         alt="Snow-covered Himalayan ridgeline above the snowline"
         className={`absolute inset-0 w-full h-full object-cover transition-transform duration-[2500ms] ease-out ${
-          mounted ? "scale-105" : "scale-110"
+          mounted ? "scale-100" : "scale-100"
         }`}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/55 to-navy-950/20" />
