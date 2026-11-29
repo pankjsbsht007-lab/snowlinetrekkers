@@ -57,7 +57,7 @@ export default function Navbar() {
               isSolid ? "text-navy-900" : "text-white"
             }`}
           >
-            Snowline Trekkers
+            <h2> Snowline Trekkers </h2>
           </span>
         </NavLink>
 
@@ -88,11 +88,11 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden md:flex items-right gap-6">
           <div className="flex items-center gap-2">
             {socialLinks.map(({ label, href, icon: Icon }) => (
               <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label}
-                className={`w-8 h-8 grid place-items-center rounded-full border transition-colors ${
+                className={`w-6 h-6 grid place-items-center rounded-full border transition-colors ${
                   isSolid ? "border-blue-100 text-navy-700 hover:bg-blue-600 hover:text-white hover:border-blue-600" : "border-white/30 text-white hover:bg-white/20"
                 }`}>
                 <Icon size={14} />
