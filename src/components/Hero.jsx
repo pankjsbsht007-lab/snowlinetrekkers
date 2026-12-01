@@ -18,13 +18,13 @@ export default function Hero() {
         src={hero}
         alt="Snow-covered Himalayan ridgeline above the snowline"
         className={`absolute inset-0 w-full h-full object-cover transition-transform duration-[2500ms] ease-out ${
-          mounted ? "scale-90" : "scale-90"
+          mounted ? "scale-110" : "scale-110"
         }`}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/55 to-navy-950/20" />
       <div className="absolute inset-0 bg-gradient-to-r from-navy-950/40 via-transparent to-transparent" />
 
-      <div className="relative z-10 w-full mx-auto max-w-7xl px-5 sm:px-8 pt-28 pb-12 sm:pb-24 mt-auto">
+      <div className="flex w-auto h-auto relative z-10 w-full mx-auto max-w-[1206px] px-5 sm:px-8 pt-28 pb-12 sm:pb-24 mt-auto">
         <h1
           className={`font-display text-white leading-[1.1] text-3xl sm:text-5xl md:text-7xl max-w-3xl transition-all duration-700 delay-100 ${
             mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
