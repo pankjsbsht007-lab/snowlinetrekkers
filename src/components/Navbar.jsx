@@ -41,11 +41,11 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         isSolid
-          ? "bg-white/100 backdrop-blur shadow-[0_4px_24px_-8px_rgba(10,26,61,0.15)]"
+          ? "bg-white/95 backdrop-blur shadow-[0_4px_24px_-8px_rgba(10,26,61,0.15)]"
           : "bg-transparent"
       }`}
     >
-      <nav className="mx-auto max-w-7xl px-4 sm:px-8 flex items-center justify-between h-20">
+      <nav className="mx-auto max-w-8xl px-4 sm:px-8 flex items-center justify-between h-20">
         <NavLink to="/" className="flex items-center gap-2 shrink-0">
           <img 
             src={logoImg} 
