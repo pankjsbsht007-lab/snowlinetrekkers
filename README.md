@@ -9,7 +9,17 @@ npm install
 npm run dev       # local dev server
 npm run build      # production build -> dist/
 npm run preview    # preview the production build
+npm start          # serve the production build on PORT (default 3000)
 ```
+
+## GoDaddy cPanel deployment
+
+This app is served as a Node.js application from the generated `dist/` directory.
+In cPanel's **Setup Node.js App**, select Node.js 20.19 or newer, set the
+application root to the project directory, and set the startup file to `server.js`.
+Install dependencies, run `npm run build`, then restart the application. cPanel
+provides `PORT`; the server uses it automatically and falls back to port 3000 for
+local use.
 
 ## Structure
 
