@@ -11,6 +11,10 @@ npm run build      # production build -> dist/
 npm run preview    # preview the production build
 ```
 
+## Environment variables
+
+This Vite app currently does not require environment variables. For local configuration, copy `.env.example` to `.env.local`; Vite loads the file automatically. Variables exposed to client-side code must use the `VITE_` prefix, so never put secrets in them. `.env.local` and other environment files are ignored by Git; only `.env.example` is tracked.
+
 ## Structure
 
 - `src/data/treks.js` — the 12 official treks (source: your supplied trek-information file)
