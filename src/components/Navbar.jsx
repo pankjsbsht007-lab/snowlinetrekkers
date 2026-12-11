@@ -45,7 +45,7 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <nav className="mx-auto max-w-[1280px] px-5 sm:px-8 flex items-center justify-between h-20">
+      <nav className="mx-auto max-w-[1280px] px-4 sm:px-8 flex items-center justify-between h-16">
         <NavLink to="/" className="flex items-center gap-4 shrink-0">
           <img 
             src={logoImg} 
